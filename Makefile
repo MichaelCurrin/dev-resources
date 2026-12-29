@@ -20,9 +20,9 @@ upgrade:
 
 
 s serve:
-	bundle exec jekyll serve --trace --livereload
+	RUBYLIB="./lib$${RUBYLIB:+:$$RUBYLIB}" bundle exec jekyll serve --trace --livereload
 i serve-i:
-	bundle exec jekyll serve --trace --livereload --incremental
+	RUBYLIB="./lib$${RUBYLIB:+:$$RUBYLIB}" bundle exec jekyll serve --trace --livereload --incremental
 
 build:
-	JEKYLL_ENV=production bundle exec jekyll build --trace
+	RUBYLIB="./lib$${RUBYLIB:+:$$RUBYLIB}" JEKYLL_ENV=production bundle exec jekyll build --trace

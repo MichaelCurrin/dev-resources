@@ -1,3 +1,5 @@
+export RUBYLIB := ./lib$(if $(RUBYLIB),:$(RUBYLIB))
+
 default: install
 
 all: hooks install build
@@ -20,9 +22,9 @@ upgrade:
 
 
 s serve:
-	RUBYLIB="./lib$${RUBYLIB:+:$$RUBYLIB}" bundle exec jekyll serve --trace --livereload
+	bundle exec jekyll serve --trace --livereload
 i serve-i:
-	RUBYLIB="./lib$${RUBYLIB:+:$$RUBYLIB}" bundle exec jekyll serve --trace --livereload --incremental
+	bundle exec jekyll serve --trace --livereload --incremental
 
 build:
-	RUBYLIB="./lib$${RUBYLIB:+:$$RUBYLIB}" JEKYLL_ENV=production bundle exec jekyll build --trace
+	JEKYLL_ENV=production bundle exec jekyll build --trace

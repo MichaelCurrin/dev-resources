@@ -613,10 +613,10 @@
 
 <p>Automatic error handling.</p>
 
-<pre><code class="language-javacript">axios.get('https://httpbin.org/post').catch(err =&gt; {
-  err.response.status; // 405 "METHOD NOT ALLOWED"
-});
-</code></pre>
+<div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nx">axios</span><span class="p">.</span><span class="nf">get</span><span class="p">(</span><span class="dl">'</span><span class="s1">https://httpbin.org/post</span><span class="dl">'</span><span class="p">).</span><span class="k">catch</span><span class="p">(</span><span class="nx">err</span> <span class="o">=&gt;</span> <span class="p">{</span>
+  <span class="nx">err</span><span class="p">.</span><span class="nx">response</span><span class="p">.</span><span class="nx">status</span><span class="p">;</span> <span class="c1">// 405 "METHOD NOT ALLOWED"</span>
+<span class="p">});</span>
+</code></pre></div></div>
 
 <h4 id="automatic-json-and-form-encoded-serialization-and-parsing">Automatic JSON and form-encoded serialization and parsing</h4>
 

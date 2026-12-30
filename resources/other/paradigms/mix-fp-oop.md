@@ -18,7 +18,7 @@ That mixed style I like and it is possibly close to Procedural Programming, whic
 
 ## Languages
 
-These languages let you do choose to do either FP, or OOP, or a mixure of both.
+These languages let you do choose to do either FP, or OOP, or a mixture of both.
 
 - JavaScript
     - Supports classes for OOP.

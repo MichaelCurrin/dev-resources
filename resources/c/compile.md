@@ -3,7 +3,7 @@
 Use the C Compiler in the command-line to make executable binary files from the `.c` scripts (which are plain text). 
 
 The output file is named `a.out` by default, meaning assembler output. You can set an argument to get a custom name - usually the name your app with no extension, e.g. `helloworld`.
-You _can_ add the compiled file to version control, but is no generally the case. A compiled file will only run on the same OS and archtitecture, so often C projects will provide a `Makefile` command, so that a machine can run `make` to compile all files.
+You _can_ add the compiled file to version control, but is no generally the case. A compiled file will only run on the same OS and architecture, so often C projects will provide a `Makefile` command, so that a machine can run `make` to compile all files.
 
 Sometimes, you might choose to compile several versions of your application (such as for macOS, Linux and Windows) using C (or another language like Go or Rust). And then distributed those multiple pre-built files on GitHub Releases or for access to download on your website.
 

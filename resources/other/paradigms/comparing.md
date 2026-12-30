@@ -35,7 +35,7 @@ This video [Object Oriented Programming vs Functional Programming](https://www.y
 > - Functional programming constrains assignment.
 > - OO Programming constrains dependency management through polymorphism (from Uncle Bob).
 > - Logic Programming constrains programs to follow rules of formal logic.
-> - Machine learning Programming constrains progamming to specification of fitness functions and selection of training data.
+> - Machine learning Programming constrains programming to specification of fitness functions and selection of training data.
 
 Note you do not need **inheritance** for OOP. The first FP language "Lisp" (1958) had no inheritance but still had polymorphism.
 

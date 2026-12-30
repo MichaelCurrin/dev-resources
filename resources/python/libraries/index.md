@@ -16,7 +16,7 @@
 
 - Tkinter
 - PyQt - [PyPI](https://pypi.org/project/PyQt5/)
-- QtPy - [PyPI](https://pypi.org/project/QtPy/) abtraction layer for PyQt
+- QtPy - [PyPI](https://pypi.org/project/QtPy/) abstraction layer for PyQt
 
 
 ### Game development

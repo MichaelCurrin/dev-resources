@@ -22,7 +22,7 @@ key_links:
 
 ## Normalize vs reset
 
-> Resets impose a homogenous visual style by flattening the default styles for almost all elements. 
+> Resets impose a homogenous visual style by flattening the default styles for almost all elements.
 > 
 > In contrast, `normalize.css` retains many useful default browser styles. This means that you don’t have to redeclare styles for all the common typographic elements.
 

@@ -46,7 +46,7 @@ The URL gets deployed based on your repo name.
 You can set a Custom Domain that doesn't include CloudFare in the name, like `https://example`. But you need to buy that domain.
 
 
-### Alterative services
+### Alternative services
 
 #### CloudFare Pages vs Netlify
 
@@ -64,7 +64,7 @@ Netlify provides docs on making a config, so your settings exist outside the ser
 
 Netlify has Functions, like AWS Lambda, but much simpler to deploy. CloudFare Pages has CloudFare Workers - see [Build an API for your frontend using Cloudflare Workers](https://developers.cloudflare.com/pages/tutorials/build-an-api-with-workers).
 
-Netlify has server-side analyics serice for premium (so it works without client-side JS). CloudFare Pages has a web analytics service - I don't know about pricing.
+Netlify has server-side analyics service for premium (so it works without client-side JS). CloudFare Pages has a web analytics service - I don't know about pricing.
 
 CloudFare Pages has these, based on the log:
 

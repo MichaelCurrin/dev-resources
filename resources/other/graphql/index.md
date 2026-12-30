@@ -7,7 +7,7 @@ key_links:
   homepage: https://graphql.org
   
 
-documenation:
+documentation:
   - title: Learn
     url: https://graphql.org/learn/
 ---

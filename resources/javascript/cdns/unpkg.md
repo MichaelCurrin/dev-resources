@@ -19,7 +19,7 @@ e.g.
 
 ## Browse
 
-You can browse available files and builds. Just remeber to include the forward slash.
+You can browse available files and builds. Just remember to include the forward slash.
 
 - [https://unpkg.com/browse/react@16.7.0/](https://unpkg.com/browse/react@16.7.0/)
 

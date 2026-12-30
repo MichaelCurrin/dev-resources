@@ -81,7 +81,7 @@ fetch('https://httpbin.org/post').catch(err => {
 
 Automatic error handling.
 
-```javacript
+```javascript
 axios.get('https://httpbin.org/post').catch(err => {
   err.response.status; // 405 "METHOD NOT ALLOWED"
 });

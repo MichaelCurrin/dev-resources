@@ -37,7 +37,7 @@ link_sections:
         description: By Anthropic
       - title: Prompt Engineering Interactive Tutorial
         url: https://github.com/anthropics/prompt-eng-interactive-tutorial
-        description: By Anthropic. This is focused on using Claude AI via the API and Python, but the principles are resuable.
+        description: By Anthropic. This is focused on using Claude AI via the API and Python, but the principles are reusable.
 
       - title: Prompting Guide
         url: https://www.promptingguide.ai/

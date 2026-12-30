@@ -69,7 +69,7 @@ $ pip install Cython
             s += f(a + i * dx)
         return s * dx
     ```
-- `integrate_cy.py` - Python with type declartions. We get 4x speedup.
+- `integrate_cy.py` - Python with type declarations. We get 4x speedup.
     ```python
     def f(x: cython.double):
         return x ** 2 - x

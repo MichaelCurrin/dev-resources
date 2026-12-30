@@ -11,7 +11,7 @@ Including:
 
 ## Aim
 
-The idea is to focus on **links** to resources, as a quick reference or favorite links or bookmarks, but shared publically.
+The idea is to focus on **links** to resources, as a quick reference or favorite links or bookmarks, but shared publicly.
 
 With the aim to reduce friction so I can drop in links and titles in a CMS and not care about styling except at a theme level. Also, I can reduce duplication by pooling say React resources and linking to them from multiple repos.
 

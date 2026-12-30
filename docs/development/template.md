@@ -27,7 +27,7 @@ key_links:
   rosetta_code: ROSETTA_CODE_URL  # For a programming language
 
 links:
-  # Essential links to know about this topic, that don't fit into categories below tihs section.
+  # Essential links to know about this topic, that don't fit into categories below this section.
   - title: LINK_TITLE
     url: LINK_URL
     description: LINK_DESCRIPTION

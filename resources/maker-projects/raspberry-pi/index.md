@@ -11,7 +11,7 @@ links:
 tutorials:
   - title: Getting Started 
     url: https://www.raspberrypi.org/blog/getting-started-raspberry-pi
-    description: A post on the offical blog
+    description: A post on the official blog
 
   - title: Help videos 
     url: https://www.raspberrypi.org/help/videos/

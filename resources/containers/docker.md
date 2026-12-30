@@ -83,7 +83,7 @@ link_sections: []
     - Popular Docker images as provided on the docs
         - [Library references](https://docs.docker.com/samples/#library-references)
 
-See my own project with set up intructions, commands to run and sample projects.
+See my own project with set up instructions, commands to run and sample projects.
 
 - [MichaelCurrin/docker-quickstart](https://github.com/MichaelCurrin/docker-quickstart)
 

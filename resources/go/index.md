@@ -150,7 +150,7 @@ link_sections:
   - title: Packages
     url: http://golang.org/pkg/
     description: |
-      Includes example use for the standard library - click on a function to see the soure code.
+      Includes example use for the standard library - click on a function to see the source code.
       Also includes link to submodules and community packages
   - title: Language spec
     url: https://golang.org/ref/spec

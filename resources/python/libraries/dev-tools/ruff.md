@@ -10,5 +10,5 @@ key_links:
 
 Features to mention:
 
-- Replacment for Flake8, isort, and Black. See [What tools does Ruff replace?](https://docs.astral.sh/ruff/faq/#which-tools-does-ruff-replace).
+- Replacement for Flake8, isort, and Black. See [What tools does Ruff replace?](https://docs.astral.sh/ruff/faq/#which-tools-does-ruff-replace).
 - Supports Jupypter notebooks.

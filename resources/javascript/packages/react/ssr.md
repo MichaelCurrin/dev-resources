@@ -9,7 +9,7 @@ description: SSR in the context of React
 
 ### Flow
 
-A Node (or Deno) server running React renders HTML, which can be rendered even by a crawler, or a browser that has JS disabled. This initial app view is not interctive. Then the JS assets load later and the app becomes interacive.
+A Node (or Deno) server running React renders HTML, which can be rendered even by a crawler, or a browser that has JS disabled. This initial app view is not interctive. Then the JS assets load later and the app becomes interactive.
 
 ### Benefits
 
